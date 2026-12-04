@@ -1,3 +1,9 @@
+## v8.0.11 (2026-12-04)
+
+### Fix
+
+- **deps**: update quay.io/containers/aio docker tag to v2026.11.30
+
 ## v8.0.10 (2026-11-01)
 
 ### Fix
